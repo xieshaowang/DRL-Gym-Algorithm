@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cug-rl-lib"
+version = "0.1.0"
+description = "Organized reinforcement-learning resources and a searchable MARL algorithm catalogue"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "CUG RL Lib contributors"}]
+
+[tool.setuptools.packages.find]
+include = ["cug_rl*"]
