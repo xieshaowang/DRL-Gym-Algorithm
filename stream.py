@@ -1,3 +1,5 @@
+"""Deprecated compatibility entry point; use examples/airsim_stream.py instead."""
+
 from flask import Flask, render_template_string, Response
 
 import airsim
